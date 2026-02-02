@@ -1,0 +1,16 @@
+{
+    "filters": "Filters",
+    "rarity": "Rarity",
+    "attr1": "1st Substat",
+    "attr2": "2nd Substat",
+    "skill": "Passive Skill",
+    "status": "Status",
+    "all": "All",
+    "collected": "Collected",
+    "missing": "Missing",
+    "qty": "Qty",
+    "none": "None",
+    "empty": "No essences match the selected filters",
+    "loading": "Loading data...",
+    "error": "Error while loading data."
+}

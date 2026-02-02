@@ -1,0 +1,39 @@
+{
+  "attribute_1": [
+    "Agility",
+    "Intellect",
+    "Main Attribute",
+    "Strength",
+    "Willpower"
+  ],
+  "attribute_2": [
+    "Arts DMG Bonus",
+    "Arts Intensity",
+    "Attack",
+    "Crit Rate",
+    "Cryo DMG",
+    "Electric DMG",
+    "HP",
+    "Heat DMG",
+    "Nature DMG",
+    "Physical DMG",
+    "Treatment Bonus",
+    "Ultimate Gain Efficiency"
+  ],
+  "passive_skill": [
+    "Assault",
+    "Brutality",
+    "Combative",
+    "Crusher",
+    "Detonate",
+    "Efficacy",
+    "Flow",
+    "Fracture",
+    "Infliction",
+    "Inspiring",
+    "Medicant",
+    "Pursuit",
+    "Suppression",
+    "Twilight"
+  ]
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arknights: Endfield - Weapon Essence Tracker</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <svg class="logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#ff6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 17L12 22L22 17" stroke="#ff6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 12L12 17L22 12" stroke="#ff6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+                <h1>Arknights: Endfield</h1>
+                <div class="subtitle">Weapon Essence Tracker</div>
+            </div>
+            <select id="langSwitch" class="lang-switch">
+                <option value="en">English</option>
+                <option value="ru">Русский</option>
+            </select>
+        </header>
+        
+        <div class="filters">
+            <div class="filters-title" id="lbl-filters">Filters</div>
+            
+            <div class="filter-group">
+                <span class="filter-label" id="lbl-rarity">Rarity</span>
+                <div class="filter-options" id="filter-rarity">
+                    <div class="filter-option rarity-3" data-filter="rarity" data-value="3">3 ★</div>
+                    <div class="filter-option rarity-4" data-filter="rarity" data-value="4">4 ★</div>
+                    <div class="filter-option rarity-5" data-filter="rarity" data-value="5">5 ★</div>
+                    <div class="filter-option rarity-6" data-filter="rarity" data-value="6">6 ★</div>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <span class="filter-label" id="lbl-attr1">1st Substat</span>
+                <div class="filter-options" id="filter-attr1">
+                    <span>Loading data...</span>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <span class="filter-label" id="lbl-attr2">2nd Substat</span>
+                <div class="filter-options" id="filter-attr2">
+                    <span>Loading data...</span>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <span class="filter-label" id="lbl-skill">Passive Skill</span>
+                <div class="filter-options" id="filter-skill">
+                    <span>Loading data...</span>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <span class="filter-label" id="lbl-status">Status</span>
+                <div class="filter-options">
+                    <div class="filter-option status-filter active" data-filter="status" data-value="all" id="lbl-all">All</div>
+                    <div class="filter-option status-filter" data-filter="status" data-value="collected" id="lbl-collected">Collected</div>
+                    <div class="filter-option status-filter" data-filter="status" data-value="missing" id="lbl-missing">Missing</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="essences" id="essencesList">
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,560 @@
+[
+  {
+    "id": "artzy-tyrannical",
+    "name": "Artzy Tyrannical",
+    "weapon_type": "Handcannon",
+    "rarity": 6,
+    "attribute_1": "Intellect",
+    "attribute_2": "Crit Rate",
+    "passive_skill": "Fracture"
+  },
+  {
+    "id": "chivalric-virtues",
+    "name": "Chivalric Virtues",
+    "weapon_type": "Arts Unit",
+    "rarity": 6,
+    "attribute_1": "Willpower",
+    "attribute_2": "HP",
+    "passive_skill": "Medicant"
+  },
+  {
+    "id": "clannibal",
+    "name": "Clannibal",
+    "weapon_type": "Handcannon",
+    "rarity": 6,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "Arts DMG Bonus",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "delivery-guaranteed",
+    "name": "Delivery Guaranteed",
+    "weapon_type": "Arts Unit",
+    "rarity": 6,
+    "attribute_1": "Willpower",
+    "attribute_2": "Ultimate Gain Efficiency",
+    "passive_skill": "Pursuit"
+  },
+  {
+    "id": "detonation-unit",
+    "name": "Detonation Unit",
+    "weapon_type": "Arts Unit",
+    "rarity": 6,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "Arts Intensity",
+    "passive_skill": "Detonate"
+  },
+  {
+    "id": "dreams-of-the-starry-beach",
+    "name": "Dreams of the Starry Beach",
+    "weapon_type": "Arts Unit",
+    "rarity": 6,
+    "attribute_1": "Intellect",
+    "attribute_2": "Treatment Bonus",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "eminent-repute",
+    "name": "Eminent Repute",
+    "weapon_type": "Sword",
+    "rarity": 6,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "Physical DMG",
+    "passive_skill": "Brutality"
+  },
+  {
+    "id": "exemplar",
+    "name": "Exemplar",
+    "weapon_type": "Great Sword",
+    "rarity": 6,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "Attack",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "forgeborn-scathe",
+    "name": "Forgeborn Scathe",
+    "weapon_type": "Sword",
+    "rarity": 6,
+    "attribute_1": "Intellect",
+    "attribute_2": "Attack",
+    "passive_skill": "Twilight"
+  },
+  {
+    "id": "former-finery",
+    "name": "Former Finery",
+    "weapon_type": "Great Sword",
+    "rarity": 6,
+    "attribute_1": "Willpower",
+    "attribute_2": "HP",
+    "passive_skill": "Efficacy"
+  },
+  {
+    "id": "grand-vision",
+    "name": "Grand Vision",
+    "weapon_type": "Sword",
+    "rarity": 6,
+    "attribute_1": "Agility",
+    "attribute_2": "Attack",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "jet",
+    "name": "JET",
+    "weapon_type": "Polearm",
+    "rarity": 6,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "Attack",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "khravengger",
+    "name": "Khravengger",
+    "weapon_type": "Great Sword",
+    "rarity": 6,
+    "attribute_1": "Strength",
+    "attribute_2": "Attack",
+    "passive_skill": "Detonate"
+  },
+  {
+    "id": "mountain-bearer",
+    "name": "Mountain Bearer",
+    "weapon_type": "Polearm",
+    "rarity": 6,
+    "attribute_1": "Agility",
+    "attribute_2": "Physical DMG",
+    "passive_skill": "Efficacy"
+  },
+  {
+    "id": "navigator",
+    "name": "Navigator",
+    "weapon_type": "Handcannon",
+    "rarity": 6,
+    "attribute_1": "Intellect",
+    "attribute_2": "Cryo DMG",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "never-rest",
+    "name": "Never Rest",
+    "weapon_type": "Sword",
+    "rarity": 6,
+    "attribute_1": "Willpower",
+    "attribute_2": "Attack",
+    "passive_skill": "Flow"
+  },
+  {
+    "id": "oblivion",
+    "name": "Oblivion",
+    "weapon_type": "Arts Unit",
+    "rarity": 6,
+    "attribute_1": "Intellect",
+    "attribute_2": "Arts DMG Bonus",
+    "passive_skill": "Twilight"
+  },
+  {
+    "id": "opus-etch-figure",
+    "name": "Opus: Etch Figure",
+    "weapon_type": "Arts Unit",
+    "rarity": 6,
+    "attribute_1": "Willpower",
+    "attribute_2": "Nature DMG",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "rapid-ascent",
+    "name": "Rapid Ascent",
+    "weapon_type": "Sword",
+    "rarity": 6,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "Crit Rate",
+    "passive_skill": "Twilight"
+  },
+  {
+    "id": "sundered-prince",
+    "name": "Sundered Prince",
+    "weapon_type": "Great Sword",
+    "rarity": 6,
+    "attribute_1": "Strength",
+    "attribute_2": "Crit Rate",
+    "passive_skill": "Crusher"
+  },
+  {
+    "id": "thermite-cutter",
+    "name": "Thermite Cutter",
+    "weapon_type": "Sword",
+    "rarity": 6,
+    "attribute_1": "Willpower",
+    "attribute_2": "Attack",
+    "passive_skill": "Flow"
+  },
+  {
+    "id": "thunderberge",
+    "name": "Thunderberge",
+    "weapon_type": "Great Sword",
+    "rarity": 6,
+    "attribute_1": "Strength",
+    "attribute_2": "HP",
+    "passive_skill": "Medicant"
+  },
+  {
+    "id": "umbral-torch",
+    "name": "Umbral Torch",
+    "weapon_type": "Sword",
+    "rarity": 6,
+    "attribute_1": "Intellect",
+    "attribute_2": "Heat DMG",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "valiant",
+    "name": "Valiant",
+    "weapon_type": "Polearm",
+    "rarity": 6,
+    "attribute_1": "Agility",
+    "attribute_2": "Physical DMG",
+    "passive_skill": "Combative"
+  },
+  {
+    "id": "wedge",
+    "name": "Wedge",
+    "weapon_type": "Handcannon",
+    "rarity": 6,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "Crit Rate",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "white-night-nova",
+    "name": "White Night Nova",
+    "weapon_type": "Sword",
+    "rarity": 6,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "Arts Intensity",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "ancient-canal",
+    "name": "Ancient Canal",
+    "weapon_type": "Great Sword",
+    "rarity": 5,
+    "attribute_1": "Strength",
+    "attribute_2": "Arts Intensity",
+    "passive_skill": "Brutality"
+  },
+  {
+    "id": "aspirant",
+    "name": "Aspirant",
+    "weapon_type": "Sword",
+    "rarity": 5,
+    "attribute_1": "Agility",
+    "attribute_2": "Physical DMG",
+    "passive_skill": "Twilight"
+  },
+  {
+    "id": "chimeric-justice",
+    "name": "Chimeric Justice",
+    "weapon_type": "Polearm",
+    "rarity": 5,
+    "attribute_1": "Strength",
+    "attribute_2": "Ultimate Gain Efficiency",
+    "passive_skill": "Brutality"
+  },
+  {
+    "id": "cohesive-traction",
+    "name": "Cohesive Traction",
+    "weapon_type": "Polearm",
+    "rarity": 5,
+    "attribute_1": "Willpower",
+    "attribute_2": "Electric DMG",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "finchaser-3-0",
+    "name": "Finchaser 3.0",
+    "weapon_type": "Sword",
+    "rarity": 5,
+    "attribute_1": "Strength",
+    "attribute_2": "Cryo DMG",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "finishing-call",
+    "name": "Finishing Call",
+    "weapon_type": "Great Sword",
+    "rarity": 5,
+    "attribute_1": "Strength",
+    "attribute_2": "HP",
+    "passive_skill": "Medicant"
+  },
+  {
+    "id": "fortmaker",
+    "name": "Fortmaker",
+    "weapon_type": "Sword",
+    "rarity": 5,
+    "attribute_1": "Intellect",
+    "attribute_2": "Ultimate Gain Efficiency",
+    "passive_skill": "Inspiring"
+  },
+  {
+    "id": "freedom-to-proselytize",
+    "name": "Freedom to Proselytize",
+    "weapon_type": "Arts Unit",
+    "rarity": 5,
+    "attribute_1": "Willpower",
+    "attribute_2": "Treatment Bonus",
+    "passive_skill": "Medicant"
+  },
+  {
+    "id": "monaihe",
+    "name": "Monaihe",
+    "weapon_type": "Arts Unit",
+    "rarity": 5,
+    "attribute_1": "Willpower",
+    "attribute_2": "Ultimate Gain Efficiency",
+    "passive_skill": "Inspiring"
+  },
+  {
+    "id": "obj-arts-identifier",
+    "name": "OBJ Arts Identifier",
+    "weapon_type": "Arts Unit",
+    "rarity": 5,
+    "attribute_1": "Intellect",
+    "attribute_2": "Arts Intensity",
+    "passive_skill": "Pursuit"
+  },
+  {
+    "id": "obj-edge-of-lightness",
+    "name": "OBJ Edge of Lightness",
+    "weapon_type": "Sword",
+    "rarity": 5,
+    "attribute_1": "Agility",
+    "attribute_2": "Attack",
+    "passive_skill": "Flow"
+  },
+  {
+    "id": "obj-heavy-burden",
+    "name": "OBJ Heavy Burden",
+    "weapon_type": "Great Sword",
+    "rarity": 5,
+    "attribute_1": "Strength",
+    "attribute_2": "HP",
+    "passive_skill": "Efficacy"
+  },
+  {
+    "id": "obj-razorhorn",
+    "name": "OBJ Razorhorn",
+    "weapon_type": "Polearm",
+    "rarity": 5,
+    "attribute_1": "Willpower",
+    "attribute_2": "Physical DMG",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "obj-velocitous",
+    "name": "OBJ Velocitous",
+    "weapon_type": "Handcannon",
+    "rarity": 5,
+    "attribute_1": "Agility",
+    "attribute_2": "Ultimate Gain Efficiency",
+    "passive_skill": "Detonate"
+  },
+  {
+    "id": "opus-the-living",
+    "name": "Opus: The Living",
+    "weapon_type": "Handcannon",
+    "rarity": 5,
+    "attribute_1": "Agility",
+    "attribute_2": "Arts DMG Bonus",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "rational-farewell",
+    "name": "Rational Farewell",
+    "weapon_type": "Handcannon",
+    "rarity": 5,
+    "attribute_1": "Strength",
+    "attribute_2": "Heat DMG",
+    "passive_skill": "Pursuit"
+  },
+  {
+    "id": "seeker-of-dark-lung",
+    "name": "Seeker of Dark Lung",
+    "weapon_type": "Great Sword",
+    "rarity": 5,
+    "attribute_1": "Strength",
+    "attribute_2": "Ultimate Gain Efficiency",
+    "passive_skill": "Detonate"
+  },
+  {
+    "id": "stanza-of-memorials",
+    "name": "Stanza of Memorials",
+    "weapon_type": "Arts Unit",
+    "rarity": 5,
+    "attribute_1": "Intellect",
+    "attribute_2": "Attack",
+    "passive_skill": "Twilight"
+  },
+  {
+    "id": "sundering-steel",
+    "name": "Sundering Steel",
+    "weapon_type": "Sword",
+    "rarity": 5,
+    "attribute_1": "Agility",
+    "attribute_2": "Physical DMG",
+    "passive_skill": "Combative"
+  },
+  {
+    "id": "twelve-questions",
+    "name": "Twelve Questions",
+    "weapon_type": "Sword",
+    "rarity": 5,
+    "attribute_1": "Agility",
+    "attribute_2": "Attack",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "wild-wanderer",
+    "name": "Wild Wanderer",
+    "weapon_type": "Arts Unit",
+    "rarity": 5,
+    "attribute_1": "Intellect",
+    "attribute_2": "Electric DMG",
+    "passive_skill": "Infliction"
+  },
+  {
+    "id": "aggeloslayer",
+    "name": "Aggeloslayer",
+    "weapon_type": "Polearm",
+    "rarity": 4,
+    "attribute_1": "Willpower",
+    "attribute_2": "Arts DMG Bonus",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "contingent-measure",
+    "name": "Contingent Measure",
+    "weapon_type": "Sword",
+    "rarity": 4,
+    "attribute_1": "Agility",
+    "attribute_2": "Physical DMG",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "fluorescent-roc",
+    "name": "Fluorescent Roc",
+    "weapon_type": "Arts Unit",
+    "rarity": 4,
+    "attribute_1": "Willpower",
+    "attribute_2": "Attack",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "howling-guard",
+    "name": "Howling Guard",
+    "weapon_type": "Handcannon",
+    "rarity": 4,
+    "attribute_1": "Intellect",
+    "attribute_2": "Attack",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "hypernova-auto",
+    "name": "Hypernova Auto",
+    "weapon_type": "Arts Unit",
+    "rarity": 4,
+    "attribute_1": "Intellect",
+    "attribute_2": "Arts DMG Bonus",
+    "passive_skill": "Inspiring"
+  },
+  {
+    "id": "industry-0-1",
+    "name": "Industry 0.1",
+    "weapon_type": "Great Sword",
+    "rarity": 4,
+    "attribute_1": "Strength",
+    "attribute_2": "Attack",
+    "passive_skill": "Suppression"
+  },
+  {
+    "id": "long-road",
+    "name": "Long Road",
+    "weapon_type": "Handcannon",
+    "rarity": 4,
+    "attribute_1": "Strength",
+    "attribute_2": "Arts DMG Bonus",
+    "passive_skill": "Pursuit"
+  },
+  {
+    "id": "pathfinders-beacon",
+    "name": "Pathfinder's Beacon",
+    "weapon_type": "Polearm",
+    "rarity": 4,
+    "attribute_1": "Agility",
+    "attribute_2": "Attack",
+    "passive_skill": "Inspiring"
+  },
+  {
+    "id": "quencher",
+    "name": "Quencher",
+    "weapon_type": "Great Sword",
+    "rarity": 4,
+    "attribute_1": "Willpower",
+    "attribute_2": "HP",
+    "passive_skill": "Crusher"
+  },
+  {
+    "id": "wave-tide",
+    "name": "Wave Tide",
+    "weapon_type": "Sword",
+    "rarity": 4,
+    "attribute_1": "Intellect",
+    "attribute_2": "Attack",
+    "passive_skill": "Pursuit"
+  },
+  {
+    "id": "darhoff-7",
+    "name": "Darhoff 7",
+    "weapon_type": "Great Sword",
+    "rarity": 3,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "",
+    "passive_skill": "Assault"
+  },
+  {
+    "id": "jiminy-12",
+    "name": "Jiminy 12",
+    "weapon_type": "Arts Unit",
+    "rarity": 3,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "",
+    "passive_skill": "Assault"
+  },
+  {
+    "id": "opero-77",
+    "name": "Opero 77",
+    "weapon_type": "Polearm",
+    "rarity": 3,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "",
+    "passive_skill": "Assault"
+  },
+  {
+    "id": "peco-5",
+    "name": "Peco 5",
+    "weapon_type": "Handcannon",
+    "rarity": 3,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "",
+    "passive_skill": "Assault"
+  },
+  {
+    "id": "tarr-11",
+    "name": "Tarr 11",
+    "weapon_type": "Sword",
+    "rarity": 3,
+    "attribute_1": "Main Attribute",
+    "attribute_2": "",
+    "passive_skill": "Assault"
+  }
+]

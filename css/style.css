@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+    justify-content: space-between;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #888;
+    margin-top: 5px;
+}
+
+.lang-switch {
+    background-color: #2d2d2d;
+    color: #e0e0e0;
+    border: 1px solid #444;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+.lang-switch:hover {
+    border-color: #ff6b6b;
+}
+
+.filters {
+    background-color: #2d2d2d;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.filters-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ff6b6b;
+}
+
+.filter-group {
+    margin-bottom: 20px;
+}
+
+.filter-label {
+    font-size: 14px;
+    margin-bottom: 8px;
+    display: block;
+    color: #ccc;
+}
+
+.filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-option {
+    padding: 8px 15px;
+    background-color: #3d3d3d;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 1px solid transparent;
+    user-select: none;
+}
+
+.filter-option:hover {
+    background-color: #4d4d4d;
+}
+
+.filter-option.active {
+    color: #ffffff;
+    border-color: currentColor;
+}
+
+.filter-option.rarity-3.active {
+    background-color: #4dabf7;
+    border-color: #4dabf7;
+}
+.filter-option.rarity-4.active {
+    background-color: #cc5de8;
+    border-color: #cc5de8;
+}
+.filter-option.rarity-5.active {
+    background-color: #ffd43b;
+    color: #1a1a1a;
+    border-color: #ffd43b;
+}
+.filter-option.rarity-6.active {
+    background-color: #ff6b6b;
+    border-color: #ff6b6b;
+}
+
+.filter-option.status-filter.active {
+    background-color: #51cf66;
+    border-color: #51cf66;
+}
+
+.essences {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.essence-card {
+    background-color: #2d2d2d;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s;
+    border-left: 4px solid #3d3d3d;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.essence-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.essence-card.rarity-3 { border-left-color: #4dabf7; }
+.essence-card.rarity-4 { border-left-color: #cc5de8; }
+.essence-card.rarity-5 { border-left-color: #ffd43b; }
+.essence-card.rarity-6 { border-left-color: #ff6b6b; }
+
+.essence-card.collected {
+    opacity: 0.5;
+}
+
+.essence-image {
+    width: 100%;
+    height: 150px;
+    background-color: #3d3d3d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.essence-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.essence-content {
+    padding: 15px;
+    flex-grow: 1;
+}
+
+.essence-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.essence-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.essence-rarity {
+    display: flex;
+    align-items: center;
+}
+
+.star {
+    width: 16px;
+    height: 16px;
+    margin-left: 2px;
+    fill: #ffd43b;
+}
+
+.star.empty { fill: #444; }
+
+.essence-stats {
+    margin-top: 10px;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    border-bottom: 1px solid #3d3d3d;
+}
+
+.stat-row:last-child { border-bottom: none; }
+
+.stat-name { color: #aaa; font-size: 13px; }
+.stat-value { color: #e0e0e0; font-weight: 500; font-size: 13px; }
+
+.essence-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #252525;
+}
+
+.collected-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.collected-toggle-label {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.toggle-switch-small {
+    width: 30px;
+    height: 16px;
+    background-color: #3d3d3d;
+    border-radius: 8px;
+    position: relative;
+    transition: background-color 0.3s;
+}
+
+.toggle-switch-small::after {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #aaa;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.essence-card.rarity-3.collected .toggle-switch-small { background-color: #4dabf7; }
+.essence-card.rarity-4.collected .toggle-switch-small { background-color: #cc5de8; }
+.essence-card.rarity-5.collected .toggle-switch-small { background-color: #ffd43b; }
+.essence-card.rarity-6.collected .toggle-switch-small { background-color: #ff6b6b; }
+
+.essence-card.collected .toggle-switch-small::after {
+    transform: translateX(14px);
+    background-color: #ffffff;
+}
+
+.counter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.counter-button {
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    background-color: #3d3d3d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.counter-button:hover { background-color: #4d4d4d; }
+
+.counter-button svg {
+    width: 16px;
+    height: 16px;
+    fill: #e0e0e0;
+}
+
+.counter-value {
+    width: 40px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: #e0e0e0;
+    background-color: #3d3d3d;
+    border-radius: 4px;
+    padding: 4px 0;
+}
+
+.counter-label { font-size: 12px; color: #888; }
+
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .essences { grid-template-columns: 1fr; }
+    .filter-options { flex-direction: column; }
+    .filter-option { width: 100%; }
+    header { flex-direction: column; align-items: flex-start; gap: 15px; }
+    .lang-switch { width: 100%; }
+}
